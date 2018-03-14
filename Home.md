@@ -9,7 +9,7 @@ Welcome to the ionic-3-basico wiki!
 
 `select * from ionic; `
 
-**Ionic Bold**
+****Ionic Bold****
 
 Ionic Italico
 
